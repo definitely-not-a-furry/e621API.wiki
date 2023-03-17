@@ -1,4 +1,6 @@
-<h4> Sorting <a id="sorting"></a></h4><p>By default, posts are ordered from highest ID to lowest ID (newest posts first).</p>
+# Sorting
+
+Here's an easy table of sorting modifiers:
 
 Search | What it does | Search | What it does
 -- | -- | -- | --
@@ -13,6 +15,22 @@ order:filesize | Largest file size first | order:filesize_asc | Smallest file si
 order:landscape | Wide and short to tall and thin | order:portrait | Tall and thin to wide and short
 order:change | Sorts by last update sequence |   |  
 order:duration | Video duration longest to shortest | order:duration_asc | Video duration shortest to longest
-<!--EndFragment-->
 
 * If you need deterministic results, add randseed:123 to your search. Passing the same seed will return the same set of random posts. This supports pagination, and the following pages will contain no duplicates.
+
+# User-Based Metatags
+
+These metatags are used to search for posts based on user-related information.
+
+The basic form is metatag:username (e.g., favoritedby:Bob)  
+Search | What it does  
+ -- | --
+user:user|Posts uploaded by user
+user:!17633 | Posts uploaded by a user with the ID # 17633, rather than the name "17633"
+fav:user|Posts favorited by user
+approver:user|Posts approved by user
+deletedby:user|Posts deleted by user
+commenter:user|Posts commented on by user
+noteupdater:user|Posts with notes updated by user
+
+* Change last 'user' with any username
