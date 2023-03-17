@@ -14,11 +14,7 @@ order:filesize | Largest file size first | order:filesize_asc | Smallest file si
 order:landscape | Wide and short to tall and thin | order:portrait | Tall and thin to wide and short
 order:change | Sorts by last update sequence |   |  
 order:duration | Video duration longest to shortest | order:duration_asc | Video duration shortest to longest
-
-<p><strong></strong>* If you need deterministic results, add <a rel="nofollow" class="dtext-link" href="https://e621.net/posts?tags=order:random&amp;randseed:123">randseed:123</a>
- to your search. Passing the same seed will return the same set of 
-random posts. This supports pagination, and the following pages will 
-contain no duplicates.</p><!--EndFragment-->
+<!--EndFragment-->
 </body>
 </html>
 
