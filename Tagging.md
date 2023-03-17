@@ -1,5 +1,5 @@
 <html><body>
-<!--StartFragment--><h4><a rel="nofollow" class="dtext-link dtext-wiki-link" href="https://e621.net/help/cheatsheet#top">↑</a> Sorting <a id="sorting"></a></h4><p>By default, posts are ordered from highest ID to lowest ID (newest posts first).</p>
+<!--StartFragment--><h4> Sorting <a id="sorting"></a></h4><p>By default, posts are ordered from highest ID to lowest ID (newest posts first).</p>
 
 Search | What it does | Search | What it does
 -- | -- | -- | --
