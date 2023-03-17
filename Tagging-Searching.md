@@ -1,3 +1,24 @@
+# Basics
+
+cat dog
+ Search for posts that are tagged with both cat and dog. Tags are separated by spaces.
+
+red_panda african_wild_dog
+Words within each tag are separated by underscores.
+
+~cat ~dog
+Search for posts that are tagged either cat or dog (or both). May not work well when combined with other syntaxes.
+
+-chicken
+Search for posts that don't have the chicken tag.
+
+fox -chicken
+Search for posts that are tagged with fox and are not tagged with chicken.
+
+african_*
+Search for posts with any tag that starts with african_, such as african_wild_dog or african_golden_cat. May not work well when combined with other syntaxes.
+Limit one wildcard per search.
+
 # Sorting
 
 Here's an easy table of sorting modifiers:
