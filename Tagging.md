@@ -1,5 +1,4 @@
-<html><body>
-<!--StartFragment--><h4> Sorting <a id="sorting"></a></h4><p>By default, posts are ordered from highest ID to lowest ID (newest posts first).</p>
+<h4> Sorting <a id="sorting"></a></h4><p>By default, posts are ordered from highest ID to lowest ID (newest posts first).</p>
 
 Search | What it does | Search | What it does
 -- | -- | -- | --
@@ -15,7 +14,5 @@ order:landscape | Wide and short to tall and thin | order:portrait | Tall and th
 order:change | Sorts by last update sequence |   |  
 order:duration | Video duration longest to shortest | order:duration_asc | Video duration shortest to longest
 <!--EndFragment-->
-</body>
-</html>
 
-* If you need deterministic results, add [randseed:123](https://e621.net/posts?tags=order:random&randseed:123) to your search. Passing the same seed will return the same set of random posts. This supports pagination, and the following pages will contain no duplicates.
+* If you need deterministic results, add randseed:123 to your search. Passing the same seed will return the same set of random posts. This supports pagination, and the following pages will contain no duplicates.
